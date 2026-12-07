@@ -1,0 +1,10 @@
+{
+	"name": "LSadls",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://pocretailstrorageaccount.dfs.core.windows.net/"
+		}
+	}
+}
